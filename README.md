@@ -11,8 +11,9 @@ This repository holds the **macOS download** (see [Releases](../../releases)). T
 - **Mac:** download the `.dmg` from [Releases](../../releases), open it and drag Pragmatic Audio Player to Applications. It is
   signed and notarised by Apple.
 - **In your browser:** [informedlistening.com/pragmaticaudio-player](https://informedlistening.com/pragmaticaudio-player/).
-- **iPhone and iPad, Android, Windows:** through the App Store, Google Play and the Microsoft Store, as each is approved. The links
-  are on the [apps page](https://www.pragmaticaudio.com/apps/).
+- **Windows 11:** from the [Microsoft Store](https://apps.microsoft.com/detail/9MXFDJLMZBGP).
+- **iPhone and iPad, Android:** through the App Store and Google Play, where 1.0.1 is in review. The links will be on the
+  [apps page](https://www.pragmaticaudio.com/apps/).
 
 ## Privacy
 
